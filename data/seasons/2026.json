@@ -5,13 +5,13 @@
   ],
   "summary": {
     "championshipPosition": 2,
-    "championshipPoints": 304,
+    "championshipPoints": 316,
     "isChampion": false,
     "wins": 4,
     "podiums": 13,
     "poles": 2,
     "fastestLaps": 2,
-    "racesEntered": 21,
+    "racesEntered": 22,
     "seasonComplete": false
   },
   "races": [
@@ -569,20 +569,23 @@
       "country": "Qatar",
       "date": "2026-11-29",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/2026_Qatar_Grand_Prix",
-      "team": null,
-      "qualifying": null,
-      "grid": null,
-      "finish": null,
-      "positionText": null,
-      "status": null,
-      "points": null,
+      "team": "Red Bull",
+      "qualifying": 6,
+      "grid": 6,
+      "finish": 4,
+      "positionText": "4",
+      "status": "Finished",
+      "points": 12,
       "win": false,
       "podium": false,
       "pole": false,
       "fastestLap": false,
-      "standingAfter": null,
+      "standingAfter": {
+        "position": 2,
+        "points": 316
+      },
       "youtubeVideoId": null,
-      "upcoming": true
+      "upcoming": false
     },
     {
       "round": 23,
