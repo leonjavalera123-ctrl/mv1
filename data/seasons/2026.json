@@ -5,14 +5,14 @@
   ],
   "summary": {
     "championshipPosition": 2,
-    "championshipPoints": 316,
+    "championshipPoints": 341,
     "isChampion": false,
-    "wins": 4,
-    "podiums": 13,
+    "wins": 5,
+    "podiums": 14,
     "poles": 2,
-    "fastestLaps": 2,
-    "racesEntered": 22,
-    "seasonComplete": false
+    "fastestLaps": 3,
+    "racesEntered": 23,
+    "seasonComplete": true
   },
   "races": [
     {
@@ -595,20 +595,23 @@
       "country": "UAE",
       "date": "2026-12-06",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix",
-      "team": null,
-      "qualifying": null,
-      "grid": null,
-      "finish": null,
-      "positionText": null,
-      "status": null,
-      "points": null,
-      "win": false,
-      "podium": false,
+      "team": "Red Bull",
+      "qualifying": 4,
+      "grid": 4,
+      "finish": 1,
+      "positionText": "1",
+      "status": "Finished",
+      "points": 25,
+      "win": true,
+      "podium": true,
       "pole": false,
-      "fastestLap": false,
-      "standingAfter": null,
+      "fastestLap": true,
+      "standingAfter": {
+        "position": 2,
+        "points": 341
+      },
       "youtubeVideoId": null,
-      "upcoming": true
+      "upcoming": false
     }
   ]
 }

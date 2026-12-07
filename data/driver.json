@@ -8,12 +8,12 @@
     "wikipediaUrl": "http://en.wikipedia.org/wiki/Max_Verstappen"
   },
   "career": {
-    "raceStarts": 255,
-    "wins": 75,
-    "podiums": 140,
+    "raceStarts": 256,
+    "wins": 76,
+    "podiums": 141,
     "poles": 53,
-    "fastestLaps": 38,
-    "points": 3760.5,
+    "fastestLaps": 39,
+    "points": 3785.5,
     "championshipSeasons": [
       2021,
       2022,
